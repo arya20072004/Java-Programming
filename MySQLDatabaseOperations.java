@@ -9,7 +9,7 @@ public class MySQLDatabaseOperations {
     // Database connection variables
     private static final String DB_URL = "jdbc:mysql://localhost:3306/agriproduct"; // Change to your database name
     private static final String USER = "root"; // Change to your MySQL username
-    private static final String PASSWORD = "Arya#2004"; // Add your MySQL password
+    private static final String PASSWORD = System.getenv("MYSQL_PASSWORD"); // Set this before running
 
     public static void main(String[] args) {
         try {
